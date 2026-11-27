@@ -3,9 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Ejercicio 1</title>
+  <style>
+    table {
+      border-collapse: collapse;
+    }
+    td {
+      border: 2px solid black;
+      text-align: center;
+      padding: 16px;
+    }
+  </style>
 </head>
 <body>
-  
+  <h1>Fusión de columnas</h1>
+    <table>
+      <tr><td colspan="2">A</td></tr>
+      <tr><td>B</td><td>C</td></tr>
+    </table>
+  <h1>Fusión de filas</h1>
+    <table>
+      <tr><td>A</td><td rowspan="2">B</td></tr>
+      <tr><td>C</td></tr>
+    </table>
+  <h1>Fusión de columnas</h1>
+    <table>
+      <tr><td colspan="3">A</td><td>B</td></tr>
+      <tr><td>C</td><td colspan="2">D</td><td>E</td></tr>
+      <tr><td colspan="4">F</td></tr>
+      <tr><td>G</td><td>H</td><td>I</td><td>J</td></tr>
+    </table>
+  <h1>Fusión de filas</h1>
+    <table>
+      <tr><td>A</td><td>B</td><td rowspan="3">C</td><td>D</td></tr>
+      <tr><td rowspan="2">E</td><td>F</td><td rowspan="3">G</td></tr>
+      <tr><td>H</td></tr>
+      <tr><td>I</td><td>J</td><td>K</td></tr>
+    </table>
 </body>
 </html>

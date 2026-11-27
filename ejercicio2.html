@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum</title>
+</head>
+<body>
+  <form action="insertar_cv.php" method="post">
+    <h1>Rellena tu CV</h1>
+    <fieldset>
+      <label for="nombre-curriculum">Nombre</label>
+      <br>
+      <input type="text" name="nombre" id="nombre-curriculum" maxlength="30">
+      <br>
+      <label for="apellidos-curriculum">Apellidos</label>
+      <br>
+      <input type="text" name="apellidos" id="apellidos-curriculum" maxlength="80">
+      <br>
+      <label for="password-curriculum">Contraseña</label>
+      <br>
+      <input type="password" name="contraseña" id="password-curriculum" maxlength="10">
+      <br>
+      <label for="dni-curriculum">DNI</label>
+      <br>
+      <input type="text" name="dni" id="dni-curriculum" maxlength="9" pattern="^[0-9]{8}[A-Za-z]$">
+      <br>
+      <label for="sexo">Sexo</label>
+      <br>
+      <input type="radio" name="sexo" id="sexo-mujer">Mujer
+      <br>
+      <input type="radio" name="sexo" id="sexo-hombre">Hombre
+      <br>
+      <br>
+      <label for="foto-curriculum">Incluir mi foto: </label>
+      <input type="file" name="foto" id="foto-curriculum">
+      <br>
+      <br>
+      <input type="checkbox" name="suscrito" id="suscrito-curriculum" checked> <label for="suscrito-curriculum">Suscribirme al boletín de novedades</label>
+      <br><br>
+      <input type="submit" value="Guardar cambios"> <input type="reset" value="Borrar los datos introducidos">
+    </fieldset>
+  </form>
+</body>
+</html>
