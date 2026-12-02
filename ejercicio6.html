@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Información sobre el producto</title>
+</head>
+<body>
+  <h1>Información sobre el producto</h1>
+  <form action="producto.php" method="post">
+    <fieldset>
+      <legend>Datos Básicos</legend>
+      <label for="nombre">Nombre</label>
+      <br>
+      <input type="text" name="nombre" id="nombre" maxlength="30">
+      <br><br>
+      <label for="desc">Descripción</label>
+      <br>
+      <textarea name="desc" id="desc" rows="5"></textarea>
+      <br><br>
+      <label for="foto">Foto</label> <input type="file" name="foto" id="foto">
+      <br><br>
+      <input type="checkbox" name="vistas" id="vistas"><label for="vistas">Añadir al contador de vistas</label>
+    </fieldset>
+    <fieldset>
+      <legend>Datos Económicos</legend>
+      <label for="precio">Precio</label> <input type="number" name="precio" id="precio" style="width: 32px; margin-right: 16px;"> €
+      <label for="impuestos">Impuestos</label>
+      <select name="impuestos" id="impuestos">
+        <option value="4">4%</option>
+        <option value="7">7%</option>
+        <option value="16">16%</option>
+        <option value="25">25%</option>
+      </select>
+      <br><br>
+      <label for="prom">Promoción</label>
+      <br>
+      <input type="radio" name="prom" id="ning"> Ninguno
+      <br>
+      <input type="radio" name="prom" id="trans"> Transporte
+      <br>
+      <input type="radio" name="prom" id="descuento"> Descuento del 5%
+      <br>
+    </fieldset>
+  </form>
+</body>
+</html>

@@ -6,11 +6,33 @@
   <title>Ejercicio 4</title>
 </head>
 <body>
-<select>
-<option value="uno">Un</option>
-<option value="dos">Dos</option>
-<option value="dos">Dos</option>
-<option value="tres">Tres</option>
-</select>
+  <h1>Datos seleccionables</h1>
+  <form action="select.php" method="post">
+    <label for="primero">Sistema Operativo</label><br>
+    <select id="primero" name="primero">
+      <option value="w">Windows</option>
+      <option value="l">Linux</option>
+      <option value="m">Mac</option>
+      <option value="o">Otro</option>
+    </select>
+    <br>
+    <br>
+    <label for="segundo">Sistema Operativo</label><br>
+    <select id="segundo" name="segundo" size="4">
+      <option value="w">Windows</option>
+      <option value="l">Linux</option>
+      <option value="m">Mac</option>
+      <option value="o">Otro</option>
+    </select>
+    <br>
+    <br>
+    <label for="tercer">Sistema Operativo</label><br>
+    <select id="tercer" name="tercer" size="4" multiple>
+      <option value="w">Windows</option>
+      <option value="l">Linux</option>
+      <option value="m">Mac</option>
+      <option value="o">Otro</option>
+    </select>
+  </form>
 </body>
 </html>

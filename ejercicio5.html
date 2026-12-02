@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum CV 2</title>
+</head>
+<body>
+  <h1>Rellena tu CV</h1>
+  <form action="cv.php" method="post">
+    <fieldset>
+      <legend>Datos personales</legend>
+      <label for="provincia">Provincia</label>
+      <br><br>
+      <label for="dia">Fecha de Nacimiento</label>
+      <br>
+      <input type="number" name="dia" id="dia"> de
+      <select name="mes" id="mes">
+        <option value="Enero">Enero</option>
+        <option value="Febrero">Febrero</option>
+        <option value="Marzo">Marzo</option>
+        <option value="Abril">Abril</option>
+        <option value="Mayo">Mayo</option>
+        <option value="Junio">Junio</option>
+        <option value="Julio">Julio</option>
+        <option value="Agosto">Agosto</option>
+        <option value="Septiembre">Septiembre</option>
+        <option value="Octubre">Octubre</option>
+        <option value="Noviembre">Noviembre</option>
+        <option value="Diciembre">Diciembre</option>
+      </select>
+      de <input type="number" name="year" id="year">
+      <br><br>
+      <label for="interes">Temas de interés</label>
+      <br>
+      <select name="interes" id="interes" size="5">
+        <option value="dba">Administración de base de datos</option>
+        <option value="prog">Análisis y programación</option>
+        <option value="arq">Arquitectura</option>
+        <option value="calidad">Calidad</option>
+        <option value="erp">ERP, CRM, Business Intelligence</option>
+      </select>
+    </fieldset>
+  </form>
+</body>
+</html>
