@@ -6,12 +6,43 @@
   <title>Ejercicio 3</title>
 </head>
 <body>
-  <form action="">
+  <h1>Formulario Estructurado</h1>
+  <form action="estructurado.php" method="post">
     <fieldset>
-      <legend>Hola</legend>
+      <legend>Datos personales</legend>
+      <label for="nombre-form">Nombre</label>
+      <br>
+      <input type="text" name="nombre" id="nombre-form" maxlength="30">
+
+      <br>
+      
+      <label for="apellidos-form">Apellidos</label>
+      <br>
+      <input type="text" name="apellidos" id="apellidos-form" maxlength="80">
+
+      <br>
+
+      <label for="dni-form">DNI</label>
+      <br>
+      <input type="text" name="dni" id="dni-form" maxlength="9" pattern="^[0-9]{8}[A-Za-z]$">
     </fieldset>
     <fieldset>
-      
+      <legend>Datos de conexión</legend>
+      <label for="user-form">Nombre de usuario</label>
+      <br>
+      <input type="text" name="user" id="user-form" maxlength="30">
+
+      <br>
+
+      <label for="password-form">Contraseña</label>
+      <br>
+      <input type="password" name="contraseña" id="password-form" maxlength="20">
+
+      <br>
+
+      <label for="password2-form">Repite la Contraseña</label>
+      <br>
+      <input type="password" name="contraseña2" id="password2-form" maxlength="20">
     </fieldset>
   </form>
 </body>
